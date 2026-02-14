@@ -1,0 +1,11 @@
+{
+    "user": {},
+    "days": {},
+    "exercise_templates": [],
+    "app_settings": {
+        "bg": "#0D1117",
+        "header_bg": "#161B22",
+        "accent": "#E63946",
+        "card_bg": "#252A33"
+    }
+}
